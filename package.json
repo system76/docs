@@ -12,21 +12,21 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "^0.4.6",
-    "@astrojs/starlight": "^0.42.8",
+    "@astrojs/markdown-satteri": "^0.4.10",
+    "@astrojs/starlight": "^0.43.2",
     "@iconify-json/fa6-brands": "^1.2.6",
     "@iconify-json/fa6-solid": "^1.2.4",
-    "@iconify-json/simple-icons": "^1.2.101",
-    "@system76/satteri-relative-markdown-links": "^1.1.0",
-    "asciinema-player": "^3.17.0",
-    "astro": "^7.4.4",
+    "@iconify-json/simple-icons": "^1.2.105",
+    "@system76/satteri-relative-markdown-links": "^1.1.1",
+    "asciinema-player": "^3.19.0",
+    "astro": "^7.4.13",
     "astro-icon": "^1.2.0",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "vite-plugin-static-copy": "^4.1.1"
   },
   "devDependencies": {
-    "@playwright/cli": "^0.1.23",
-    "prettier": "^3.9.10",
+    "@playwright/cli": "^0.1.25",
+    "prettier": "^3.10.1",
     "prettier-plugin-astro": "^1.1.2",
     "prettier-plugin-organize-imports": "^4.3.0"
   },

@@ -37,13 +37,13 @@ While this guide does not cover every method of gaming on Pop!_OS, it explores s
 
 ## Steam
 
-**Steam** is a game client developed by Valve that provides access to the Steam library and store. You can use Steam to download, install, launch, and manage games on your system.
+**Steam** is a game client developed by Valve that provides access to the Steam library and store. Steam can be used to download, install, launch, and manage games on a Pop!_OS system.
 
-Many games include native Linux support. For Windows-only games, Steam can use **Proton**, a compatibility layer that allows many Windows games to run on Linux.
+Many games include native Linux support. For Windows games, Steam uses **Proton**, a compatibility layer that allows most Windows games to run on Linux.
 
 ### Install Steam From the COSMIC Store
 
-Open the **COSMIC Store** and search for _Steam_ or click the **Steam (installer)** icon on the COSMIC Store home page.
+Open the **COSMIC Store** and search for **Steam** or click the **Steam (installer)** icon on the COSMIC Store home page.
 
 The COSMIC Store indicates which version of an application can be installed and includes a dropdown list if multiple options are available. Steam has a System Package and Flatpak version available for installation. The System Package is recommended for this particular application. Verify that the System Package is selected and click the **Install** button.
 
@@ -56,21 +56,21 @@ Once installed, use the Applications button to search for and run **Steam**.
 
 Open the **Terminal** application by pressing the Super Key <kbd><Icon name="fa6-brands:ubuntu" /></kbd>/<kbd><Icon name="simple-icons:popos" /></kbd>/<kbd>SUPER</kbd> and searching for _Terminal_ . 
 
-<Aside type="tip">You can open the Terminal by simply pushing **SUPER + T** on your keyboard!</Aside>
+<Aside type="tip">The Terminal can be opened on Pop!_OS by simply pushing **SUPER + T** on the keyboard!</Aside>
 
 ![Application Library](./img/search-terminal.png)
 
-Once the **Terminal** application is opened you can use the Command Line tool `apt` to search for it like so:
+Once the **Terminal** application is opened, use the Command Line tool `apt` to search for it like so:
 
 ```bash
 apt search steam
 ```
 
-In the image below, we'll note that Steam has the **steam-installer** package name and the **steam** package name. **steam** is a transitional package for **steam-installer**.
+In the image below, note that Steam has the **steam-installer** package name and the **steam** package name. **steam** is a transitional package for **steam-installer**.
 
 ![Terminal](./img/terminal-steam-search.png)
 
-Installing **Steam** will point to **steam-installer** when you install it. Because of this, you can install either package and end up with steam installed. Either option will work.
+Installing **Steam** will point to **steam-installer** when installing it. Because of this, either package can be installed to end up with steam installed.
 
 After locating the correct application name for **Steam,** complete the install with `apt`. Type this command into the terminal and press <kbd>Enter</kbd>:
 
@@ -88,17 +88,16 @@ After installing there may be a **Local** entry and a **System** entry. These bo
 
 ![COSMIC Applications](./img/application-list.png)
 
-### Steam Play (Proton)
+### Using Proton
 
-#### Protondb - Compatibility Reviews by the Community for games on Steam
+#### Protondb (Troubleshoot Steam Games)
 **Proton** is a compatibility layer tool which enables support for Windows games on Linux. It's based on the **Wine** project alterations made by Valve to help overall gaming compatibility. Visit the [Protondb database](https://www.protondb.com/) to confirm if a specific game has been tested and verified working using Proton. Game compatibility is calculated into an average from community feedback for each game and assigned a medal scoring system from _Platinum_ through _Borked_. Protondb does not provide ratings for games outside of Steam.
 
+Popular games with many reviews are seemingly reliable, but if the recent or most of the reviews are many years old, compatibility may have since changed. It's important to read the timestamps on game scores provided by users. Some games are rated _Bronze_, _Silver_, or even _Borked_ because it previously didn't work, but now it does and hasn't been updated on ProtonDB yet. Protondb does not provide ratings for games outside of Steam.
 
-Popular games with many reviews are seemingly reliable, but if the recent or most of the reviews are many years old, compatibility may have changed since then. It's important to read the timestamps on game scores provided by users. Some games are rated _Bronze_, _Silver_, or even _Borked_ because it previously didn't work, but now it does and hasn't been updated on ProtonDB yet. Protondb does not provide ratings for games outside of Steam.
+Protondb is a useful database on how to get games that have trouble running on Steam or Linux up and running. Some users may report that they needed specific **launch options** or tweaks in order to get particular games to run properly, though most games on Steam, play without any changes needed. This makes protondb useful only for the very few games that have still trouble. 
 
-Protondb is also a useful database on how to get games running if you are having issues with a particular title on Steam. Some users may report that you need special **launch options** or tweaks in order to get particular games to run properly. 
-
-<Aside type="tip">It's possible to sign in to protondb with your Steam account and view your entire Steam Library and check compatibility that way.</Aside>
+<Aside type="tip">It's possible to sign in to protondb with a Steam account and view that account's entire Steam Library on the website in order to check compatibility that way.</Aside>
 
 ![protondb's Explore Page](./img/protondb-explore.png)
 
@@ -107,27 +106,26 @@ Proton is enabled by default on Steam so there's nothing needed to start playing
 
 To manage the default version of Proton across Steam as a whole, visit Steam Settings:
 
-<b>Steam -> Settings -> Compatibility</b> There is a dropdown for <b>"Default compatibility tool"</b> where you can change the default version of Proton.
+<b>Steam -> Settings -> Compatibility</b> There is a dropdown for <b>"Default compatibility tool"</b> which can change the default version of Proton.
 
 ![Steam Settings](./img/steam/default-proton.png)
 
-If you need to change a Proton version for a specific game, you would do that on a per-game basis in your Steam Library instead of changing that in the Settings menu for Steam as a whole. **Proton Experimental** has historically provided good results.
+If a Proton version needs to be changed for a specific game, that would be performed on a per-game basis in the Steam Library instead of changing that in the Settings menu for Steam as a whole. **Proton Experimental** has historically provided good results.
 
 ### Proton vs. Native
 
-From a user interface standpoint, there is not a big visual difference between launching a Linux Native game and a game using Proton. The first picture is of a Windows game using Proton, the second is a Linux Native game.
-Once you've enabled Steam Play, they both present the usual green "Play" button.
+From a user interface standpoint, there is not a big visual difference between launching a Linux Native game and a game using Proton. The first picture is of a Windows game using Proton, the second is a Linux Native game. They both present the usual green "Play" button, though one of them is ran using Steam Play
 
 **A Game Running Through Proton on Steam**
 ![Playing a Proton Game](./img/steam/playing-proton-game.png)
 **A Game Running Natively on Steam**
 ![Playing a native game](./img/steam/playing-native-game.png)
 
-The <b>"i" (information)</b> button in the top-right corner of the game info pane, Proton games display <b>Runs on this computer via Steam Play</b> and shows the Proton version selected. If it reads <b>Steam Linux Linux Runtime 1.0</b> or higher, it is a native Linux version that will play when you launch the game.
+The <b>"i" (information)</b> button in the top-right corner of the game info pane, Proton games display <b>Runs on this computer via Steam Play</b> and shows the Proton version selected. If it reads <b>Steam Linux Linux Runtime 1.0</b> or higher, it is a native Linux version that will play when the game is launched.
 
 ![Skyrim Info Pane](./img/steam/skyrim-info-pane.png)
 
-The information button will also let you know who selected the Proton version. If it says <b>by you</b>, it is using the Proton version you selected either from your default selected Proton or a version specified for that particular game. If it says by <b>Valve Testing</b>, that means that Valve has tested the game and recommends a specific version of Proton they believe works best. To override the version Valve has selected, it's possible to change the Proton version for that specific game.
+The information button will also show who selected the Proton version. If it says <b>by you</b>, it is using the Proton version that the user selected, either from their default selected Proton or a version specified for that particular game. If it says by <b>Valve Testing</b>, that means that Valve has tested the game and recommends a specific version of Proton they believe works best. To override the version Valve has selected, it's possible to change the Proton version for that specific game.
 
 ![Skyrim Detail](./img/steam/steamplay-detail.png)
 
@@ -155,11 +153,11 @@ To change the Proton version:
 ### An Introduction to Proton Manager Tools
 Valve's official Proton release may not provide optimal compatibility for specific games, or community contributors may discover improvements not yet implemented by Valve. If a game is not working with mainline or experimental versions of Proton, consider trying a community-contributed fork.
 
-- **ProtonGE** is a popular fork created by Glorious Eggroll. Glorious Eggroll tests newer games in Proton, and often implements bug fixes ahead of Valve's official releases. You can view Glorious Eggroll's Github repo for ProtonGE [here](https://github.com/GloriousEggroll/proton-ge-custom).
+- **ProtonGE** is a popular fork created by Glorious Eggroll. Glorious Eggroll tests newer games in Proton, and often implements bug fixes ahead of Valve's official releases. Glorious Eggroll's Github repo for ProtonGE can be found [here](https://github.com/GloriousEggroll/proton-ge-custom).
 
 **How to Install and update Custom Proton Versions**
 
-In order to install ProtonGE or another version of Proton, it is recommended that you use one of the following Proton management applications. You can select any of the following based on which one fits your needs best.
+In order to install ProtonGE or another version of Proton, it is recommended to use one of the following Proton management applications. Any of the following can be used and it is up to user preference on what they prefer.
 
 #### ProtonUp-Qt
 
@@ -169,7 +167,7 @@ ProtonUp-Qt is a community-maintained GUI tool based on AUNaseef's CLI tool. The
 
 #### ProtonPlus
 
-ProtonPlus is another community-maintained GUI tool that allows downloading Proton versions. It can be used instead of ProtonUp-Qt if you prefer it's interface. It allows downloading Proton versions and wrappers for various game launchers such as Steam, Lutris, and others. Much like ProtonUp-Qt, it automatically installs these in the correct location to be found by Steam and their respective launchers. The ProtonPlus Github repository can be found [here](https://github.com/Vysp3r/ProtonPlus)
+ProtonPlus is another community-maintained GUI tool that allows downloading Proton versions. It allows downloading Proton versions and wrappers for various game launchers such as Steam, Lutris, and others. Much like ProtonUp-Qt, it automatically installs these in the correct location to be found by Steam and their respective launchers. The ProtonPlus Github repository can be found [here](https://github.com/Vysp3r/ProtonPlus)
 
 ![ProtonPlus Interface](./img/protonplus-overview.png)
 
@@ -199,14 +197,14 @@ ProtonPlus is available as a Flatpak in the COSMIC Store. Launch the COSMIC Stor
     <TabItem label="Install Protonup">
 #### Install Protonup
 
-Before installing, confirm that Steam is installed and you've logged into the Steam account once before exiting the application. Installing **protonup**, will require the Python CLI package manager, **pipx**.  Open a terminal and enter the following command to install **pipx**.
+Before installing, confirm that Steam is installed and is logged into a Steam account once before exiting the application. Installing **protonup**, will require the Python CLI package manager, **pipx**.  Open a terminal and enter the following command to install **pipx**.
 
 ```bash
 sudo apt update
 sudo apt install pipx
 ```
 
-Confirm the location pipx is going to be installing programs in is included in your **PATH**. This enables the ability to launch applications in the terminal by simply typing their names and the terminal will understand what you're trying to run. To confirm the location, run the following command;
+Confirm the location pipx is going to be installing programs in is included in your **PATH**. This enables the ability to launch applications in the terminal by simply typing their names and the terminal will understand what is being run. To confirm the location, run the following command;
 
 ```
 pipx ensurepath
@@ -234,7 +232,7 @@ Downloaded 100.0% - 507.9 MiB/507.9 MiB
 [INFO] Installed in: /home/system76/.steam/root/compatibilitytools.d/GE-Proton11-3
 ```
 
-**protonup** can also be used to install older versions of ProtonGE. For example, if you have a game that works better on an older release, you can install that version by first using the `protonup --releases` command to list versions. Next, specify the version to install by running `protonup -t`, followed by a specific release number:
+**protonup** can also be used to install older versions of ProtonGE. For example, if a game works better on an older release, that version can be installed by first using the `protonup --releases` command to list versions. Next, specify the version to install by running `protonup -t`, followed by a specific release number:
 
 ```bash
 protonup -t GE-Proton10-13
@@ -246,14 +244,14 @@ Downloaded 100.0% - 479.0 MiB/479.0 MiB
 [INFO] Installed in: /home/system76/.steam/root/compatibilitytools.d/GE-Proton10-13
 ```
 
-For a full list of **protonup** options, run `protonup --help` in a terminal to be shown all available commands. For example, the `-r TAG` option allows you to remove existing installations.
+For a full list of **protonup** options, run `protonup --help` in a terminal to be shown all available commands. For example, the `-r TAG` option removes existing installations.
     </TabItem>
   </Tabs>
 </Aside>
 <Aside type="note"> For new community versions of Proton to show up, fully exit out of Steam and relaunch it. To close Steam, right click the icon in the panel and close it there or left click "Steam" in the top left corner of the window and select "Exit" to close Steam fully.</Aside>
 ## Faugus Launcher
 
-**Faugus Launcher** is a game launcher, written in Python. It's a simple and lightweight app for running Windows games and the launcher itself supports gamepads, making it great for launching games and apps from the couch, your computer desk, or wherever you like to play games.
+**Faugus Launcher** is a game launcher, written in Python. It's a simple and lightweight app for running Windows games and the launcher itself supports gamepads, making it great for launching games and apps from the couch, a computer desk, and anywhere else.
 
 Faugus is available as a **Flatpak** in the **COSMIC Store**. It can also be downloaded from their repository as either an **AppImage**, **.deb**, or through **apt** in the **terminal** after adding their repository. The repository for Faugus Launcher can be viewed [here](https://github.com/Faugus/faugus-launcher).
 
@@ -536,11 +534,9 @@ The first thing you may want to do is configure your settings. This is entirely 
 
 To modify settings, click the three vertically stacked lines icon for the **Menu Button** and click on **Preferences**
 
-![Lutris Access to Settings Menu](./img/lutris/accessing-preferences.png)
+![Lutris Access to Settings Menu](./img/lutris/accessing-preferences.png) A **Runner** is the method used in this example. Windows games will run through Proton or Wine, while Linux games would use either the Steam, Linux, or Flatpak runners. Additional Runners can be installed in Preferences.
 
 The Lutris Settings menu allows interface changes, and the ability to enable or disable **Runners**, **Sources**, your Lutris and Steam **Accounts**,and the **Default Installation Directory**.
-
- A **Runner** is the method used in this example. Windows games will run through Proton or Wine, while Linux games would use either the Steam, Linux, or Flatpak runners. Additional Runners can be installed in Preferences. 
 
  A **Source** is where you get the game from. This can be Steam, GOG, Battle.net, or Itch.io.
 

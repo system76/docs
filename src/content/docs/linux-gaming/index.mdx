@@ -267,11 +267,11 @@ Faugus is available as a **Flatpak** in the **COSMIC Store**. It can also be dow
     <TabItem label="Installing Flatpak via COSMIC Store">
 #### Install Faugus Launcher from the COSMIC Store
 
-Open the **COSMIC Store** application and confirm all applications are up to date, including flatpaks. Each time the store opens, it will load in data for all flatpaks. If it's been a while since you've opened COSMIC Store or if it's your first time using it, updating applications on COSMIC Store may take a little longer than usual. You can still use the store while it's syncing, but flatpaks may not show up until after this sync has completed. You can see whether or not the store has fully loaded by observing if the loading circle is spinning in the top right corner to the left of the settings cog wheel. After the store has finished loading, store content will all be up to date.
+Open the **COSMIC Store** application and confirm all applications are up to date, including flatpaks. Each time the store opens, it will load in data for all flatpaks. If it's been a while since COSMIC Store has been opened or if it's the first time using it, updating applications on COSMIC Store may take a little longer than usual. The store can still be used while it's syncing, but flatpaks may not show up until after this sync has completed. Sync status can be seen by observing if the loading circle is spinning in the top right corner to the left of the settings cog wheel. After the store has finished loading, store content will all be up to date.
 
 ![COSMIC Store Syncing](./img/cosmic-store/syncing.png)
 
-Once the COSMIC Store has fully updated, search for **Faugus**. The only version of this application available is the Flatpak version of this application unless you added the repository's instructions. To install the Flatpak application, click the **Install** button.
+Once the COSMIC Store has fully updated, search for **Faugus**. The only version of this application available is the Flatpak version of this application unless it's been added via the repository's instructions. To install the Flatpak application, click the **Install** button.
 
 ![COSMIC Store Faugus Launcher](./img/cosmic-store/faugus.png)
     </TabItem>
@@ -282,7 +282,7 @@ Open the **Terminal** application by searching for **Terminal** after pressing t
 
 ![Activities Overview](./img/search-terminal.png)
 
-Once the **Terminal** application is opened you can use the Command Line tool `flatpak` to search for it with the following command:
+Once the **Terminal** application is open, use the command line tool `flatpak` to search for it with the following command:
 
 ```bash
 flatpak search faugus
@@ -306,7 +306,7 @@ flatpak install io.github.Faugus.faugus-launcher
 
 ## Using Faugus Launcher
 
-Now that **Faugus** up and running, there's a few tweaks that can be set depending on user preferences. By default, **Faugus** installs in List Interface mode, but it has support for a variety of modes such as **list**, **grid**, **cover**, and **carousel** modes. The launcher supports being launched in windowed, maximized, or fullscreen view. The layout can also be changed to a clean layout or a stylized view that puts your game art first. Much like **Steam**, it also supports Categories to organize your library, but many of the features need to be enabled. Out of the box, **Faugus** launches into a minimalist **List Mode** view.
+Now that **Faugus** up and running, there's a few tweaks that can be set depending on user preferences. By default, **Faugus** installs in List Interface mode, but it has support for a variety of modes such as **list**, **grid**, **cover**, and **carousel** modes. The launcher supports being launched in windowed, maximized, or fullscreen view. The layout can also be changed to a clean layout or a stylized view that puts game artwork first. Much like **Steam**, it also supports Categories to organize the game library, but many of the features need to be enabled. Out of the box, **Faugus** launches into a minimalist **List Mode** view.
 
 ### Configure Settings
 
@@ -315,27 +315,27 @@ To modify settings, click the settings gear cog icon in the bottom left of the a
 
 ![Faugus List Mode Access to Settings Menu](./img/faugus/Main-Settings.png)
 
-The settings menu has a lot of options to adjust the application behavior. The built-in Proton Manager allows you to download different Proton versions for Faugus. It also allows you to change your **Default Prefix location**, which can be thought of as the **virtualized Windows environment** that gets created for each game.
+The settings menu has a lot of options to adjust the application behavior. The built-in Proton Manager enables the ability to download different Proton versions for Faugus. It also allows the user to change the **Default Prefix location**, which can be thought of as the **virtualized Windows environment** that gets created for each game.
 
 #### Proton/Wine Prefixes
 
-Each Prefix has a **virtualized C:\ drive** which mimics a Windows directory structure for the game. This is where the game's save data will be stored along with any mods that would go in the **AppData** directory of a Windows install. While not necessary, it's possible to place the files for your game inside of a prefix which effectively treats the **Wine/Proton Prefix** as both the location where the game is installed and the environment for that game all in one directory. When installing games from a setup file, this will also be where games are installed to by default.
+Each Prefix has a **virtualized C:\ drive** which mimics a Windows directory structure for the game. This is where the game's save data will be stored along with any mods that would go in the **AppData** directory of a Windows install. While not necessary, it's possible to place the files for a game inside of a prefix which effectively treats the **Wine/Proton Prefix** as both the location where the game is installed and the environment for that game all in one directory. When installing games from a setup file, this will also be where games are installed to by default.
 
-To store the games somewhere separate from the prefix, it's possible to move the game files to another location such as a second drive, while still keeping your prefixes somewhere else. The entire prefix can be stored on another drive.
+To store the games somewhere separate from the prefix, it's possible to move the game files to another location such as a second drive, while still keeping prefixes somewhere else. The entire prefix can be stored on another drive.
 
 ![Faugus Settings](./img/faugus/Settings-General.png)
 
-On our system, we're using multiple launchers, and we like to keep them all in one, singular location. The default location that **Faugus** likes to create Prefixes is in **~/Faugus**, but we prefer **~/Games/Faugus**. By putting everything under a subdirectory of **Games**, we can have separate directories for Lutris, Heroic, or any other game launchers you may want to try out and have it all in one, easy to access directory. If you'd like, you can even set this to be on a different drive entirely such as **/mnt/extradrive/Games/Faugus** if you have another drive you store all your games on. Ultimately, there is no harm in leaving the default, but if you'll find yourself installing games from multiple installers, you will want to use a drive that has space to install games on.
+On our system, we're using multiple launchers, and we like to keep them all in one, singular location. The default location that **Faugus** likes to create Prefixes is in **~/Faugus**, but we prefer **~/Games/Faugus**. By putting everything under a subdirectory of **Games**, separate directories for Lutris, Heroic, or any other game launchers can all be kept all in one, easy to access directory. If preferred, this can be set to be on a different drive entirely such as **/mnt/extradrive/Games/Faugus** if another drive is mounted to store games on. Ultimately, there is no harm in leaving the default so long as the drive has space to store games and/or their prefixes.
 
-<Aside type="note"> In Linux, when a **~/** is present, this is shortform for your user's home directory. In the examples above, the examples would point to **/home/system76/Games/Faugus** if your username for the computer is system76. </Aside>
+<Aside type="note"> In Linux, when a **~/** is present, this is shortform for the current user's home directory. In the examples above, the examples would point to **/home/system76/Games/Faugus** if the currently logged in username for the computer is system76. </Aside>
 
 #### SteamGridDB Integration
 
-SteamGridDB is a website that features artwork for just about any game you can think of including games not on Steam. It was originally created specifically as a database of art assets for Steam when Valve added the ability to customize your library and non-steam games by adding your own artwork to Steam. It has since become popular for other launchers on Linux for grabbing artwork for games.
+SteamGridDB is a website that features artwork for just about any game, including games not on Steam. It was originally created specifically as a database of art assets for Steam when Valve added the ability to customize Steam library and non-steam games by adding custom game artwork to Steam. It has since become popular for other launchers on Linux for grabbing artwork for games.
 
 SteamGridDB can be viewed [here](https://www.steamgriddb.com/).
 
-Faugus Launcher supports SteamGridDB integration to scrape covers and banners for your games. Only **Cover** and **Carousel** modes support cover art and banner art. Covers can be grabbed with no API Key required, while banners will require an API key to scrape artwork. If you have an API Key, you can freely select which banners or covers you want by left clicking them when adding or editing a game you've added. While covers don't require an API Key, the cover chosen for you will be whatever the very first one is on SteamGridDB. If you want to modify this, it's possible to manually fetch it via URL or a locally saved image on your computer. Banners currently do not work without an API Key.
+Faugus Launcher supports SteamGridDB integration to scrape covers and banners for games. Only **Cover** and **Carousel** modes support cover art and banner art. Covers can be grabbed with no API Key required, while banners will require an API key to scrape artwork. If an API Key is present, banners or covers can be freely selected as desired by left clicking them when adding or editing a game. While covers don't require an API Key, the cover chosen automatically will be whatever the very first one is on SteamGridDB. If desired, it's possible to manually fetch artwork via URL or a locally saved image on the computer. Banners currently do not work without an API Key.
 
 To add an API key, navigate to **Interface** on the top menu bar of your settings menu to tab over to the Interface menu. Click the Checkbox for **SteamGridDB** to turn it on and click the magnifying glass icon to open SteamGridDB's login page in your default web browser. Once you log in to your Steam account, you will be granted an API key from SteamGridDB which you can copy and paste into the **API Key** field. Doing this will unlock the ability to grab banner art which has a checkbox to toggle on and off on the right side. Each API key is unique to your account and should **NOT** be shared with others you don't trust. In the event that happens, you can always revoke and request a new API key from SteamGridDB.
 
